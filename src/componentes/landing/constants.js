@@ -1,6 +1,6 @@
-/** Enlace de descarga del APK (build EAS / Expo). */
-export const APK_URL =
-  'https://expo.dev/artifacts/eas/fBgxkLiVtOS437lflCezEHwKuDlP4RuAECFI-2Qy12Y.apk';
+/** APK servido desde public/ (origen: d/zyra-1-0-0.apk). */
+export const APK_URL = '/zyra-1-0-0.apk';
+export const APK_FILENAME = 'zyra-1-0-0.apk';
 
 /** WhatsApp de contacto para complejos (formato internacional sin +) */
 export const WHATSAPP_COMPLEJOS = '573001234567';

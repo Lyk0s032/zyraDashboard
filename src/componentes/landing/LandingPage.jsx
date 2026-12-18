@@ -2,7 +2,7 @@ import { useEffect, useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { motion, useInView } from 'framer-motion';
 import { Download, MessageCircle, ArrowRight } from 'lucide-react';
-import { APK_URL, WHATSAPP_URL, CONTACT_EMAIL } from './constants';
+import { APK_URL, APK_FILENAME, WHATSAPP_URL, CONTACT_EMAIL } from './constants';
 import { PhoneFrame } from './PhoneFrame';
 import { ScreenMarcador, ScreenClub, ScreenRotacion, ScreenComplejos } from './screens';
 
@@ -38,8 +38,7 @@ function DownloadApkButton({ className = '', size = 'lg' }) {
   return (
     <a
       href={APK_URL}
-      target="_blank"
-      rel="noopener noreferrer"
+      download={APK_FILENAME}
       className={`inline-flex items-center justify-center gap-2 rounded-xl bg-[#00FF66] font-semibold text-black transition hover:bg-[#33ff85] active:scale-[0.98] ${pad} ${className}`}
     >
       <Download className={size === 'lg' ? 'h-5 w-5' : 'h-4 w-4'} strokeWidth={2.5} />
