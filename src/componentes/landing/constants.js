@@ -1,6 +1,6 @@
-/** APK servido desde public/ (origen: d/zyra-1-0-0.apk). */
-export const APK_URL = '/zyra-1-0-0.apk';
-export const APK_FILENAME = 'zyra-1-0-0.apk';
+/** APK servido desde public/ (origen: d/zyra-1-0-1.apk). */
+export const APK_URL = '/zyra-1-0-1.apk';
+export const APK_FILENAME = 'zyra-1-0-1.apk';
 
 /** WhatsApp de contacto para complejos (formato internacional sin +) */
 export const WHATSAPP_COMPLEJOS = '573001234567';
